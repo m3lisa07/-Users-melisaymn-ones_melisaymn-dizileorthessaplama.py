@@ -1,0 +1,16 @@
+sayilar = []
+
+for i in range(4):
+    sayi = float(input(f"{i+1}. notunu gir: "))
+    sayilar.append(sayi)
+
+
+toplam = 0
+for sayi in sayilar:
+    toplam += sayi 
+ortalama = toplam / len(sayilar)
+
+print("                ")
+print("notların:", sayilar)
+print("notlarının toplamı:", toplam)
+print("ortalaması", ortalama)
